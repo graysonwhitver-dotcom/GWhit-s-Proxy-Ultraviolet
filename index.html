@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050805">
+  <title>GWhit’s Proxy</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="GWhit’s Proxy home"><span class="brand-mark">G</span><span>GWHIT<span class="muted">’S</span> PROXY</span></a>
+    <div class="status"><span class="status-dot"></span><span id="statusText">SYSTEM READY</span></div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> PRIVATE WEB GATEWAY</div>
+      <h1>Browse beyond<br><span>the ordinary.</span></h1>
+      <p class="intro">A clean Ultraviolet-powered browsing interface.</p>
+      <form id="proxyForm" class="search-panel">
+        <label class="sr-only" for="address">Website or search</label>
+        <span class="prompt">&gt;_</span>
+        <input id="address" name="address" autocomplete="url" spellcheck="false" placeholder="Enter a URL or search the web" required>
+        <button type="submit" id="goButton">LAUNCH <span>↗</span></button>
+      </form>
+      <p class="hint">Example: example.com or a search phrase</p>
+      <div class="error" id="error" role="alert" hidden></div>
+    </section>
+    <section class="quick-links" aria-label="Quick links">
+      <div class="section-label">QUICK ACCESS</div>
+      <div class="link-grid">
+        <button class="quick-link" data-url="https://www.wikipedia.org/"><span class="link-icon">W</span><span><b>Wikipedia</b><small>Knowledge base</small></span><span class="arrow">↗</span></button>
+        <button class="quick-link" data-url="https://www.google.com/"><span class="link-icon">G</span><span><b>Google</b><small>Search engine</small></span><span class="arrow">↗</span></button>
+        <button class="quick-link" data-url="https://www.duckduckgo.com/"><span class="link-icon">D</span><span><b>DuckDuckGo</b><small>Private search</small></span><span class="arrow">↗</span></button>
+      </div>
+    </section>
+    <footer><span>GWHIT’S PROXY</span><span>ULTRAVIOLET FRONTEND</span></footer>
+  </main>
+  <script src="./static/uv/uv.bundle.js"></script>
+  <script src="./static/uv/uv.config.js"></script>
+  <script src="./register-sw.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
