@@ -1,8 +1,8 @@
 /* Ultraviolet configuration for GWhit’s Proxy.
-   Works from a domain root or a GitHub Pages repository subpath. */
+   Assets live at the repository root, including on GitHub Pages project sites. */
 (() => {
   const root = typeof document !== "undefined" && document.currentScript
-    ? new URL("../../", document.currentScript.src)
+    ? new URL("./", document.currentScript.src)
     : new URL("./", self.location.href);
   const path = (part) => new URL(part, root).pathname;
 
@@ -11,8 +11,8 @@
     bare: path("bare/"),
     encodeUrl: Ultraviolet.codec.xor.encode,
     decodeUrl: Ultraviolet.codec.xor.decode,
-    handler: path("static/uv/uv.handler.js"),
-    bundle: path("static/uv/uv.bundle.js"),
-    config: path("static/uv/uv.config.js"),
+    handler: path("uv.handler.js"),
+    bundle: path("uv.bundle.js"),
+    config: path("uv.config.js"),
   };
 })();
