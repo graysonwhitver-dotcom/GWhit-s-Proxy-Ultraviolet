@@ -1,0 +1,15 @@
+{
+  "name": "gwhit-bare-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bare server backend for the GWhit Ultraviolet project",
+  "scripts": {
+    "start": "bare-server-node --port ${PORT:-8080} --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "2.0.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
