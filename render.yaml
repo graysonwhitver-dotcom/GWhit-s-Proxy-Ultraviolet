@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: gwhit-bare-backend
+    runtime: node
+    plan: free
+    rootDir: bare-backend
+    buildCommand: npm install
+    startCommand: npm start
